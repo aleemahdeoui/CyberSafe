@@ -1,2 +1,7 @@
 # CyberSafe
-Cybersecurity Awareness Website with HTML CSS Bootstrap
+CyberSafe is a website dedicated to cybersecurity awareness.
+
+## Technologies
+- HTML5
+- CSS3
+- Bootstrap
