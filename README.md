@@ -1,3 +1,4 @@
+# CyberSafe - Cybersecurity Website
 ## Project Description
 
 CyberSafe is an educational website designed to raise awareness
